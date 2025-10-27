@@ -1,0 +1,208 @@
+.terminal-container {
+  height: 100vh;
+  width: 100vw;
+  background-color: #000;
+  color: #00ff00;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+}
+
+.terminal-header {
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #00ff00;
+}
+
+.header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.header-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #00ff00;
+}
+
+.header-subtitle {
+  font-size: 12px;
+  color: #00ff00;
+  opacity: 0.8;
+}
+
+.terminal-nav {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+}
+
+.terminal-nav span {
+  color: #00ff00;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.terminal-nav span:not(:nth-child(even)):hover {
+  opacity: 0.7;
+  text-decoration: underline;
+}
+
+.terminal-nav span:nth-child(even) {
+  cursor: default;
+}
+
+.terminal-main {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+.terminal-left {
+  width: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid #00ff00;
+  padding: 40px;
+}
+
+.terminal-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.terminal-output {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  margin-bottom: 10px;
+}
+
+.terminal-output::-webkit-scrollbar {
+  width: 8px;
+}
+
+.terminal-output::-webkit-scrollbar-track {
+  background: #000;
+}
+
+.terminal-output::-webkit-scrollbar-thumb {
+  background: #00ff00;
+  border-radius: 4px;
+}
+
+.terminal-line {
+  margin-bottom: 15px;
+}
+
+.command-line {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.prompt {
+  color: #00ff00;
+  white-space: nowrap;
+}
+
+.command-text {
+  color: #00ff00;
+}
+
+.output-text {
+  color: #00ff00;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  line-height: 1.6;
+  padding-left: 0;
+}
+
+.output-text a {
+  color: #00ff00;
+  text-decoration: underline;
+}
+
+.output-text a:hover {
+  opacity: 0.7;
+}
+
+.terminal-input-container {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.terminal-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #00ff00;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  caret-color: transparent;
+}
+
+.cursor {
+  display: inline-block;
+  width: 8px;
+  height: 16px;
+  background-color: #00ff00;
+  animation: blink 1s infinite;
+  margin-left: -8px;
+}
+
+@keyframes blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+.terminal-footer {
+  padding: 10px 20px;
+  border-top: 1px solid #00ff00;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.footer-time {
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .terminal-main {
+    flex-direction: column;
+  }
+
+  .terminal-left {
+    width: 100%;
+    min-height: 300px;
+    border-right: none;
+    border-bottom: 1px solid #00ff00;
+  }
+
+  .terminal-nav {
+    flex-wrap: wrap;
+    font-size: 11px;
+  }
+
+  .terminal-header {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+}
