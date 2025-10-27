@@ -90,8 +90,8 @@ const Terminal = () => {
     <div className="terminal-container">
       <header className="terminal-header">
         <div className="header-left">
-          <div className="header-title">Mark Gatere</div>
-          <div className="header-subtitle">Software Engineer</div>
+          <div className="header-title">Surya Teja Devi</div>
+          <div className="header-subtitle">Developer & Cyber Security Professional</div>
         </div>
         <nav className="terminal-nav">
           <span onClick={() => handleNavClick('help')}>help</span>
@@ -112,8 +112,6 @@ const Terminal = () => {
           <span>|</span>
           <span onClick={() => handleNavClick('leadership')}>leadership</span>
           <span>|</span>
-          <span onClick={() => handleNavClick('sudo')}>sudo</span>
-          <span>|</span>
           <span onClick={() => handleNavClick('clear')}>clear</span>
         </nav>
       </header>
@@ -129,7 +127,7 @@ const Terminal = () => {
               <div key={index} className="terminal-line">
                 {item.command && (
                   <div className="command-line">
-                    <span className="prompt">gatere@portfolio:~$</span>
+                    <span className="prompt">surya@portfolio:~$</span>
                     <span className="command-text">{item.command}</span>
                   </div>
                 )}
@@ -141,7 +139,7 @@ const Terminal = () => {
           </div>
 
           <form onSubmit={handleSubmit} className="terminal-input-container">
-            <span className="prompt">gatere@portfolio:~$</span>
+            <span className="prompt">surya@portfolio:~$</span>
             <input
               ref={inputRef}
               type="text"
@@ -158,7 +156,7 @@ const Terminal = () => {
       </div>
 
       <footer className="terminal-footer">
-        <span>gatere@portfolio:~$</span>
+        <span>surya@portfolio:~$</span>
         <span className="footer-time">{new Date().toLocaleString()}</span>
       </footer>
     </div>

@@ -13,8 +13,8 @@
 
 .profile-card {
   position: relative;
-  width: 300px;
-  height: 400px;
+  width: 380px;
+  height: 480px;
   background: linear-gradient(145deg, #0a0a0a, #1a1a1a);
   border: 2px solid #00ff00;
   border-radius: 12px;
@@ -22,6 +22,7 @@
   transform-style: preserve-3d;
   cursor: pointer;
   overflow: hidden;
+  box-shadow: 0 0 30px rgba(0, 255, 0, 0.2);
 }
 
 .card-glow {
@@ -40,7 +41,7 @@
   height: 100%;
   display: flex;
   flex-direction: column;
-  padding: 20px;
+  padding: 24px;
   z-index: 2;
 }
 
@@ -48,7 +49,9 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  margin-bottom: 20px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(0, 255, 0, 0.3);
 }
 
 .github-icon {
@@ -68,31 +71,102 @@
   font-weight: bold;
 }
 
-.card-image {
+.card-body {
   flex: 1;
   display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
+  flex-direction: column;
 }
 
-.card-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+.id-card {
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(0, 255, 0, 0.3);
   border-radius: 8px;
-  border: 1px solid #00ff00;
-  filter: grayscale(100%) brightness(0.8) contrast(1.2);
-  transition: filter 0.3s ease;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
-.profile-card:hover .card-image img {
-  filter: grayscale(50%) brightness(0.9) contrast(1.1);
+.id-photo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+}
+
+.id-photo img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 3px solid #00ff00;
+  object-fit: cover;
+  box-shadow: 0 0 20px rgba(0, 255, 0, 0.4);
+}
+
+.id-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.id-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(0, 255, 0, 0.2);
+}
+
+.id-field:last-child {
+  border-bottom: none;
+}
+
+.id-label {
+  color: #00ff00;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  opacity: 0.7;
+}
+
+.id-value {
+  color: #00ff00;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 16px;
+  margin-top: auto;
+  border-top: 1px solid rgba(0, 255, 0, 0.3);
+}
+
+.card-badge {
+  background: rgba(0, 255, 0, 0.1);
+  border: 1px solid #00ff00;
+  color: #00ff00;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.profile-card:hover {
+  box-shadow: 0 0 40px rgba(0, 255, 0, 0.4);
 }
 
 @media (max-width: 768px) {
   .profile-card {
-    width: 250px;
-    height: 350px;
+    width: 320px;
+    height: 420px;
+  }
+
+  .id-photo img {
+    width: 120px;
+    height: 120px;
   }
 }

@@ -1,21 +1,20 @@
 export const commands = {
-  welcome: () => `Hi, I'm Mark Gatere, a Software & AI Engineer.
+  welcome: () => `Hi, I'm Surya Teja Devi, a Developer & Cyber Security Professional.
 
-Welcome to my interactive 'AI powered' portfolio terminal!
+Welcome to my interactive portfolio terminal!
 Type 'help' to see available commands.`,
 
   help: () => `Available commands:
 
   help           - Show this help message
-  about          - Learn more about me
+  about          - Learn about me
   projects       - View my projects
   skills         - See my technical skills
-  experience     - View my work experience
-  education      - See my educational background
+  experience     - My work experience
+  contact        - How to reach me
+  education      - My educational background
   certifications - View my certifications
-  leadership     - See my leadership roles
-  contact        - Get my contact information
-  sudo           - Try your luck
+  leadership     - Leadership and community involvement
   clear          - Clear the terminal
 
 You can also click on the navigation links above.`,
@@ -23,218 +22,153 @@ You can also click on the navigation links above.`,
   about: () => `About Me
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-I'm Mark Gatere, a passionate Software Engineer and AI enthusiast based in Kenya.
-I specialize in building scalable web applications and AI-powered solutions.
+Hi, I'm Surya Teja Devi, a Developer & Cybersecurity Enthusiast.
 
-My journey in tech started with a curiosity about how things work, and has evolved
-into a career focused on creating innovative solutions that make a difference.
+I specialize in:
+• Full-Stack Development (Java, React, Node.js)
+• Cybersecurity & Bug Bounty Hunting
+• Cloud Infrastructure & Automation
+• AI/ML Applications in Security
 
-I'm particularly interested in:
-• Full-stack web development
-• Artificial Intelligence and Machine Learning
-• Cloud technologies and DevOps
-• Open source contributions
-
-When I'm not coding, you can find me exploring new technologies, contributing to
-open source projects, or sharing knowledge with the developer community.`,
+I'm passionate about building secure, scalable systems and solving real-world
+problems through technology. My work bridges the gap between development and
+security, ensuring robust and efficient solutions.`,
 
   skills: () => `Technical Skills
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Programming Languages:
-  • JavaScript/TypeScript
-  • Python
+Languages:
   • Java
+  • JavaScript
+  • Python
   • C++
-  • SQL
 
-Frontend:
+Frameworks & Technologies:
   • React.js
-  • Next.js
-  • Vue.js
-  • HTML5/CSS3
-  • Tailwind CSS
-  • Redux
-
-Backend:
   • Node.js
-  • Express.js
-  • FastAPI
-  • Django
-  • RESTful APIs
-  • GraphQL
-
-AI/ML:
-  • TensorFlow
-  • PyTorch
-  • OpenAI API
-  • Natural Language Processing
-  • Computer Vision
-
-Databases:
-  • MongoDB
-  • PostgreSQL
+  • Express
+  • Tailwind CSS
+  • Material UI
+  • Firebase
   • MySQL
-  • Redis
+  • MongoDB
 
-DevOps & Cloud:
-  • Docker
-  • Kubernetes
-  • AWS
-  • Google Cloud Platform
-  • CI/CD
-  • Git/GitHub`,
+Cybersecurity Tools:
+  • Burp Suite
+  • Nmap
+  • Wireshark
+  • OSSEC
+  • Recon & Dorking (Google, GitHub)
+  • Vulnerability Assessment & Penetration Testing`,
 
-  projects: () => `Featured Projects
+  projects: () => `Recent Projects
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-1. AI Portfolio Assistant
-   An intelligent portfolio website with natural language interaction
-   Tech Stack: React, OpenAI API, Node.js
+1. AI-Powered Ambulance Traffic System
+   Built with OpenCV & TensorFlow to detect ambulances and optimize
+   traffic signals.
+   Tech Stack: Python, OpenCV, TensorFlow
+   Status: Completed
+
+2. Tractor Rental Platform
+   End-to-end rental solution with authentication, booking, and
+   real-time tracking.
+   Tech Stack: Flutter, Firebase, Node.js
    Status: Live
 
-2. Real-time Collaboration Platform
-   A web-based tool for team collaboration with live editing
-   Tech Stack: Next.js, Socket.io, MongoDB, Redis
-   Status: In Development
+3. CyberRecon
+   Automated reconnaissance & dorking tool for bug bounty hunters
+   with stylized reporting.
+   Tech Stack: Python, BeautifulSoup, Selenium
+   Status: Active Development
 
-3. Smart Task Manager
-   AI-powered task management with priority suggestions
-   Tech Stack: React, Python, FastAPI, TensorFlow
+4. Automated Cyber Threat Detection
+   Hybrid OSSEC + Isolation Forest ML system for enterprise threat
+   monitoring.
+   Tech Stack: Python, OSSEC, Scikit-learn
+   Status: Completed
+
+5. Network Performance Benchmarking
+   Full-stack project with React.js frontend & Node.js backend.
+   Tech Stack: React.js, Node.js, Express, MongoDB
    Status: Live
 
-4. Open Source Contributions
-   Active contributor to various open source projects
-   • React libraries
-   • Python packages
-   • Documentation improvements
+Each project highlights my focus on innovation, security, and scalability.`,
 
-5. Terminal Portfolio
-   Interactive terminal-style portfolio website
-   Tech Stack: React, CSS3, JavaScript
-   Status: Live (You're using it!)
-
-View more on GitHub: <a href="https://github.com/gateremark" target="_blank">github.com/gateremark</a>`,
-
-  experience: () => `Work Experience
+  experience: () => `Professional Experience
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Software Engineer
-Tech Company | 2022 - Present
-• Developed and maintained full-stack web applications
-• Implemented AI features using machine learning models
-• Collaborated with cross-functional teams
-• Optimized application performance and scalability
-• Mentored junior developers
+Cybersecurity Intern
+AICTE Palo Alto Networks | Jul 2024 – Sep 2024
+• Hands-on experience with firewalls, IDS/IPS, and security policies
+• Implemented real-world security best practices
+• Learned cloud security, threat intelligence, and ethical hacking
+• Worked on security automation and incident response
 
-Frontend Developer
-Startup Inc. | 2021 - 2022
-• Built responsive web applications using React
-• Implemented modern UI/UX designs
-• Integrated RESTful APIs
-• Improved application load times by 40%
+Projects (2024–2025)
+• Built AI-powered security & full-stack systems
+• Focused on bridging development with cybersecurity principles
+• Developed automated tools for security testing and monitoring`,
 
-Freelance Developer
-Self-Employed | 2020 - 2021
-• Developed custom web solutions for various clients
-• Created e-commerce platforms
-• Built portfolio and landing pages
-• Provided technical consulting services`,
-
-  education: () => `Education
+  education: () => `Educational Background
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Bachelor of Science in Computer Science
-University of Technology | 2018 - 2022
-• GPA: 3.8/4.0
-• Focus: Software Engineering and AI
-• Relevant Coursework:
-  - Data Structures and Algorithms
-  - Machine Learning
-  - Web Development
-  - Database Systems
-  - Cloud Computing
+🎓 Bachelor of Engineering in Computer Science
+CMR College of Engineering & Technology | 2021 – 2025
+• Focus: Software Engineering and Cybersecurity
+• GPA: Distinction
 
-Online Courses & Certifications:
-• Advanced React Development
-• Machine Learning Specialization
-• AWS Cloud Practitioner
-• Full Stack Web Development
-• Python for Data Science`,
+📚 Continuous Learning:
+• Bug Bounty Hunting & Penetration Testing
+• Java Full-Stack Development
+• Cloud Security & AI/ML in Cybersecurity
+• Advanced Security Tools and Methodologies`,
 
   certifications: () => `Certifications
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-✓ AWS Certified Cloud Practitioner
-  Amazon Web Services | 2023
+✓ AICTE – Palo Alto Networks Cybersecurity Virtual Internship
+  AICTE Palo Alto Networks | 2024
 
-✓ Professional Scrum Master I (PSM I)
-  Scrum.org | 2023
+✓ Ethical Hacking & Penetration Testing
+  Self-learning & Practical Experience | 2023-2024
 
-✓ Machine Learning Specialization
-  Stanford University (Coursera) | 2022
+✓ Java Full-Stack Development
+  Comprehensive Training | 2023
 
-✓ React Developer Certification
-  Meta | 2022
-
-✓ Full Stack Web Development
-  FreeCodeCamp | 2021
-
-✓ Python for Data Science
-  IBM | 2021`,
+✓ Cloud Security Fundamentals
+  Online Certification | 2024`,
 
   leadership: () => `Leadership & Community
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Tech Community Lead
-Local Developer Community | 2022 - Present
-• Organized tech meetups and workshops
-• Mentored aspiring developers
-• Facilitated knowledge sharing sessions
-• Built a community of 500+ developers
+Department Coordinator – Azura Event, CMRCET
+CMR College of Engineering & Technology | 2025
+• Organized & coordinated student activities across 2nd–4th year
+• Led team of 30+ volunteers for successful event execution
+• Managed logistics and technical arrangements
 
-Open Source Maintainer
-GitHub | 2021 - Present
-• Maintained multiple open source projects
-• Reviewed and merged pull requests
-• Provided support to contributors
-• Grew project community
+Student Council Member
+CMR College of Engineering | 2022 – Present
+• Led technical workshops & hackathons with 200+ participants
+• Represented students in academic decision-making
+• Organized coding competitions and tech talks
 
-University Tech Club President
-Computer Science Society | 2020 - 2022
-• Led a team of 50+ members
-• Organized hackathons and coding competitions
-• Coordinated with industry partners
-• Increased club membership by 200%
-
-Volunteer Coding Instructor
-Non-profit Organization | 2020 - 2021
-• Taught programming to underprivileged students
-• Developed curriculum for beginners
-• Conducted weekly coding sessions`,
+Community Involvement:
+• Active contributor to security awareness initiatives
+• Engaged in bug bounty & open-source communities
+• Mentor for junior students in cybersecurity
+• Regular participant in CTF competitions`,
 
   contact: () => `Contact Information
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Feel free to reach out to me through any of these channels:
 
-Email:     <a href="mailto:mark@gatere.me">mark@gatere.me</a>
-GitHub:    <a href="https://github.com/gateremark" target="_blank">github.com/gateremark</a>
-LinkedIn:  <a href="https://linkedin.com/in/markgatere" target="_blank">linkedin.com/in/markgatere</a>
-Twitter:   <a href="https://twitter.com/gateremark" target="_blank">@gateremark</a>
-Website:   <a href="https://gateremark.me" target="_blank">gateremark.me</a>
+📧 Email:     <a href="mailto:devisuryateja823@gmail.com">devisuryateja823@gmail.com</a>
+💼 LinkedIn:  <a href="https://linkedin.com/in/suryatejadevi" target="_blank">linkedin.com/in/suryatejadevi</a>
+🐙 GitHub:    <a href="https://github.com/SuryaSai14" target="_blank">github.com/SuryaSai14</a>
 
-I'm always open to interesting conversations and collaboration opportunities!`,
-
-  sudo: () => `[sudo] password for gatere: 
-
-Sorry, try again.
-[sudo] password for gatere: 
-
-Nice try! 😄
-
-But you don't have sudo privileges here.
-This is a portfolio, not a production server!
-
-Type 'help' to see what you can actually do.`,
+I'm always open to interesting conversations, collaborations, security
+consulting, or tech discussions!`,
 };
